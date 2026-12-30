@@ -2,10 +2,18 @@
 
 I'm a solo builder in Egypt. I make video tools, AI skills and free kits that teach an AI one job at a time.
 
+<p align="center">
+  <img src="images/style-sheet.png" width="100%" alt="Motion styles from Virlo: Clay, Pixel portrait, and coming-soon styles.">
+</p>
+
 ## Live
 
 - **[Virlo Studio](https://www.virlo.studio)**: make short animated videos in your browser. Every feature is free.
 - **[MBAI Group](https://mbai-group.com)**: web design, apps and AI agents, with free open-source kits.
+
+## Styles I made
+
+<img src="images/pixel-portrait.png" width="480" alt="Pixel portrait: an 8-bit Mona Lisa with a lollipop.">
 
 ## Public repos
 
